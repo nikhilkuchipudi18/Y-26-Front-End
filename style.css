@@ -1,0 +1,31 @@
+body {
+     background-color: yellowgreen;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(0, 139, 35);
+    padding: 15px;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+#nikhil {
+    color: black;
+    font-size: 25px;
+}
+p{
+    color:blue;
+    font-size: 20px;
+}
+
+button {
+    background-color:darkred;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+}
